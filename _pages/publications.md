@@ -8,7 +8,7 @@ nav_order: 3
 ---
 
 Selected publications:
-1. **Jena S.G.**, Nagaraja S, Earl A.S., Driller-Colangelo A.R., Quezada M.A., Oreskovic E., Horlbeck M.A., Zhang R., Gomarga W., Buenrostro J.D. [Engineered histones reshape chromatin in human cells.](https://www.biorxiv.org/content/10.1101/2025.09.10.674980v1) bioRxiv 2025, _in revision, Cell_
+1. **Jena S.G.**, Nagaraja S, Earl A.S., Driller-Colangelo A.R., Quezada M.A., Oreskovic E., Horlbeck M.A., Zhang R., Gomarga W., Buenrostro J.D. [Engineered histones reshape chromatin in human cells.](https://www.biorxiv.org/content/10.1101/2025.09.10.674980v1) bioRxiv 2025, _accepted at Cell_
 2. **Jena S.G.** [Nucleosome simulations suggest mechanisms of electrostatically-driven mesoscale chromatin evolution.](https://arxiv.org/abs/2609.24907) arXiv 2026. (working paper)
 3. Rivera-Lopez C.F., Nosella M.L., **Jena S.G.**, Bump P., Duncan E., Buenrostro J.D., Luger K., Srivastava M. [An expanded evolutionary landscape of H3 histones with variants that destabilize nucleosomes and promote chromatin accessibility.](https://www.biorxiv.org/content/10.64898/2026.11.04.764309v1) bioRxiv 2026.
 4. Verma A.\*, **Jena S.G.\***, Isakov D.R., Aoki K., Toettcher J.E., Engelhardt B.E. [A self-exciting point 
